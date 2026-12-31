@@ -1,6 +1,6 @@
 {
   "name": "elva-sdk",
-  "version": "0.6.1",
+  "version": "0.7.1",
   "description": "Post-quantum payment receipts and sealed messages for Solana apps.",
   "type": "module",
   "license": "MIT",

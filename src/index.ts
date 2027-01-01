@@ -1,5 +1,5 @@
 /** Version of this package. */
-export const VERSION = "0.7.1";
+export const VERSION = "0.8.0";
 export * from "./receipt.js";
 export { buildTransferMessage, hashTransaction, readTransfer, type Transfer } from "./transfer.js";
 export * from "./order.js";

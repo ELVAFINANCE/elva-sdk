@@ -66,7 +66,7 @@ The receipt comes first and the payment second. A receipt alone never means that
 
 <p><a href="https://www.elva.finance/inspect.html"><img src="img/airdrop.webp" alt="Three steps on paper receipts. The first writes a note, the second gives away your token account with everything in it, the third sends 0.002 SOL." width="100%"></a></p>
 
-It runs in your browser and never signs. Elva issues receipts only for plain SOL transfers.
+It reads the transaction in your browser and never signs. Elva's server is asked only for lookups, such as a token's decimals. Elva issues receipts only for plain SOL transfers.
 
 ## Try it
 

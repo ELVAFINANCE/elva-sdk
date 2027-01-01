@@ -2,6 +2,10 @@
 
 Until 1.0.0, a new minor version may change the API.
 
+## 0.9.0, January 2027
+
+Nothing changed in the SDK except for the version. The website did.
+
 ## 0.8.0, January 2027
 
 Nothing changed in the SDK except for the version. The website and the Lean models did.
